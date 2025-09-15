@@ -1,0 +1,34 @@
+.width30{
+    width:30%;
+}
+.float_right{
+    float:  right !important;
+}
+.custom_img{
+    width:150px;
+    height: 150px;
+}
+.card_title_center{
+    width: 100%;
+    text-align: center !important;
+}
+
+.main-content {
+    padding: 2rem;
+}
+
+.card-stats {
+    border-left: 4px solid #0d6efd;
+}
+
+.card-stats.success {
+    border-left-color: #198754;
+}
+
+.card-stats.warning {
+    border-left-color: #ffc107;
+}
+
+.card-stats.danger {
+    border-left-color: #dc3545;
+}
